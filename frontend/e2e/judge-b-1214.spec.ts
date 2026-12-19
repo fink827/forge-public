@@ -1,6 +1,6 @@
 import { expect, test } from "@playwright/test";
 
-// Group B of the judge's pass of 2026-12-14 (docs/evidence/judge-b-fixes-2026-12-14.md): accessibility
+// Group B of the judge's pass of 2026-12-14: accessibility
 // basics (L4), values that don't apply to a Custom part's base shape (L6) and the axis gizmo on a phone (L8).
 // Real backend, no mocks.
 test.setTimeout(300_000);

@@ -2,7 +2,7 @@
 
 > Edit one part. See what changes across the machine.
 
-> **About this copy.** This repository is a one-commit public copy of the author's development repository, made on 2026-12-19, so it carries no history; commit numbers of that history are marked as omitted. Internal working notes and 3 files over 5 MB (`docs/demo/forge-demo.mp4`, `docs/evidence/generative/bracket_part.stl`, `docs/evidence/generative/bracket_part_stress.stl`; available on request) were left out; [`NOTICE.md`](NOTICE.md) covers third-party licences and binary distribution.
+> **About this copy.** This repository started as a one-commit public copy of the author's development repository, made on 2026-12-19, so it carries no history; commit numbers of that history are marked as omitted. Internal working notes and 3 files over 5 MB (`docs/demo/forge-demo.mp4`, `docs/evidence/generative/bracket_part.stl`, `docs/evidence/generative/bracket_part_stress.stl`; available on request) were left out; [`NOTICE.md`](NOTICE.md) covers third-party licences and binary distribution.
 
 **[Try it live](https://34-9-229-137.sslip.io)** (no sign-in, no key) ·
 **[Watch the 2:38 demo](https://youtu.be/JqgIGrEwemw)** ·

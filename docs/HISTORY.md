@@ -1,6 +1,6 @@
 # FORGE: development timeline
 
-This repository is a one-commit public copy of a private development repository. The private history has
+This repository started as a one-commit public copy of a private development repository. The private history has
 **880 commits that are not merges** (at `[revision omitted]`, 2026-12-19), the first on **2026-11-07**. This page
 is generated from that history and carries counts and dates only, no commit messages.
 
